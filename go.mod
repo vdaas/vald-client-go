@@ -3,8 +3,8 @@ module github.com/vdaas/vald-client-go
 go 1.27.4
 
 replace (
-	cloud.google.com/go => cloud.google.com/go v0.123.1-0.20261126064811-a874b0259a74
-	cloud.google.com/go/bigquery => cloud.google.com/go/bigquery v1.86.5-0.20261126064811-a874b0259a74
+	cloud.google.com/go => cloud.google.com/go v0.123.1-0.20261129202627-0aa74bd8da21
+	cloud.google.com/go/bigquery => cloud.google.com/go/bigquery v1.86.5-0.20261129202627-0aa74bd8da21
 	github.com/envoyproxy/protoc-gen-validate => github.com/envoyproxy/protoc-gen-validate v1.3.3
 	github.com/golang/protobuf => github.com/golang/protobuf v1.5.4
 	github.com/google/go-cmp => github.com/google/go-cmp v0.7.0
