@@ -3,20 +3,20 @@ module github.com/vdaas/vald-client-go
 go 1.27.4
 
 replace (
-	cloud.google.com/go => cloud.google.com/go v0.123.1-0.20261209001830-b0744280b5ec
-	cloud.google.com/go/bigquery => cloud.google.com/go/bigquery v1.86.5-0.20261209001830-b0744280b5ec
+	cloud.google.com/go => cloud.google.com/go v0.123.1-0.20261210021851-c7a373b64819
+	cloud.google.com/go/bigquery => cloud.google.com/go/bigquery v1.86.5-0.20261210021851-c7a373b64819
 	github.com/envoyproxy/protoc-gen-validate => github.com/envoyproxy/protoc-gen-validate v1.3.3
 	github.com/golang/protobuf => github.com/golang/protobuf v1.5.4
 	github.com/google/go-cmp => github.com/google/go-cmp v0.7.0
-	golang.org/x/crypto => golang.org/x/crypto v0.60.0
+	golang.org/x/crypto => golang.org/x/crypto v0.61.0
 	golang.org/x/lint => golang.org/x/lint v0.0.0-20241112194109-818c5a804067
-	golang.org/x/mod => golang.org/x/mod v0.43.0
-	golang.org/x/net => golang.org/x/net v0.64.0
+	golang.org/x/mod => golang.org/x/mod v0.44.0
+	golang.org/x/net => golang.org/x/net v0.65.0
 	golang.org/x/oauth2 => golang.org/x/oauth2 v0.38.0
 	golang.org/x/sync => golang.org/x/sync v0.25.0
 	golang.org/x/sys => golang.org/x/sys v0.51.0
-	golang.org/x/text => golang.org/x/text v0.44.0
-	golang.org/x/tools => golang.org/x/tools v0.53.0
+	golang.org/x/text => golang.org/x/text v0.45.0
+	golang.org/x/tools => golang.org/x/tools v0.54.0
 	golang.org/x/xerrors => golang.org/x/xerrors v0.0.0-20240903120638-7835f813f4da
 	google.golang.org/appengine => google.golang.org/appengine v1.6.8
 	google.golang.org/genproto => google.golang.org/genproto v0.0.0-20261208174415-ec42e8b014cb
@@ -37,6 +37,6 @@ require (
 
 require (
 	golang.org/x/net v0.60.0 // indirect
-	golang.org/x/sys v0.50.0 // indirect
-	golang.org/x/text v0.44.0 // indirect
+	golang.org/x/sys v0.51.0 // indirect
+	golang.org/x/text v0.45.0 // indirect
 )
