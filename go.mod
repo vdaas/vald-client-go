@@ -3,8 +3,8 @@ module github.com/vdaas/vald-client-go
 go 1.27.4
 
 replace (
-	cloud.google.com/go => cloud.google.com/go v0.123.1-0.20261210021851-c7a373b64819
-	cloud.google.com/go/bigquery => cloud.google.com/go/bigquery v1.86.5-0.20261210021851-c7a373b64819
+	cloud.google.com/go => cloud.google.com/go v0.123.1-0.20261212024148-e9bcb06e31db
+	cloud.google.com/go/bigquery => cloud.google.com/go/bigquery v1.86.6-0.20261212024148-e9bcb06e31db
 	github.com/envoyproxy/protoc-gen-validate => github.com/envoyproxy/protoc-gen-validate v1.3.3
 	github.com/golang/protobuf => github.com/golang/protobuf v1.5.4
 	github.com/google/go-cmp => github.com/google/go-cmp v0.7.0
@@ -22,14 +22,14 @@ replace (
 	google.golang.org/genproto => google.golang.org/genproto v0.0.0-20261208174415-ec42e8b014cb
 	google.golang.org/genproto/googleapis/api => google.golang.org/genproto/googleapis/api v0.0.0-20261208174415-ec42e8b014cb
 	google.golang.org/genproto/googleapis/rpc => google.golang.org/genproto/googleapis/rpc v0.0.0-20261208174415-ec42e8b014cb
-	google.golang.org/grpc => google.golang.org/grpc v1.85.1
+	google.golang.org/grpc => google.golang.org/grpc v1.86.0
 	google.golang.org/protobuf => google.golang.org/protobuf v1.36.12
 )
 
 require (
 	buf.build/gen/go/bufbuild/protovalidate/protocolbuffers/go v1.36.12-20261204210525-474a40234d2e.2
 	github.com/planetscale/vtprotobuf v0.6.1-0.20240319094008-0393e58bdf10
-	google.golang.org/genproto/googleapis/api v0.0.0-20260817212433-ac3dfec99bb1
+	google.golang.org/genproto/googleapis/api v0.0.0-20260921155816-b14227669459
 	google.golang.org/genproto/googleapis/rpc v0.0.0-20261202194610-22e8acf14972
 	google.golang.org/grpc v1.84.0
 	google.golang.org/protobuf v1.36.12
